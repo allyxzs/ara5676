@@ -1,0 +1,33 @@
+{
+ "n": 5676,
+ "name": "Fall Prevention for Elders Organizer",
+ "function": "fall prevention for elders organizer with cards, collections, records and shared responsibilities",
+ "palette": "#ffd166",
+ "layout": "wave",
+ "port": 56760,
+ "defaults": [
+  26.0,
+  6.5,
+  2.0,
+  6.0
+ ],
+ "result": [
+  19.5,
+  3.25,
+  18.5,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (fall prevention steps)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M24 96 h24 V72 h24 V48 h24 V24\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M24 78 h72\" stroke=\"#ffd166\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"88\" cy=\"14\" r=\"6\" fill=\"#ffd166\"/></svg>"
+}
